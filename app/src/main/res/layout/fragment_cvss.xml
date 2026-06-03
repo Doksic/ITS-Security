@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background">
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/cvss_title"
+                android:textSize="22sp" android:textStyle="bold"
+                android:textColor="@color/text_primary" android:layout_marginBottom="4dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/cvss_subtitle"
+                android:textSize="13sp" android:textColor="@color/text_secondary"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Add vulnerability form -->
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginBottom="24dp"
+                app:cardCornerRadius="16dp" app:cardElevation="2dp" app:strokeWidth="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="20dp">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:hint="@string/hint_vuln_name"
+                        android:layout_marginBottom="12dp"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etVulnName"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:hint="@string/hint_component"
+                        android:layout_marginBottom="16dp"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etVulnComponent"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- CVSS Preview -->
+                    <com.google.android.material.card.MaterialCardView android:id="@+id/cardCvssPreview"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp"
+                        app:cardCornerRadius="12dp" app:cardElevation="0dp"
+                        app:cardBackgroundColor="@color/background"
+                        app:strokeWidth="1dp" app:strokeColor="@color/outline">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:orientation="horizontal" android:padding="12dp" android:gravity="center_vertical">
+                            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                                android:text="@string/label_current_score" android:textSize="13sp" android:textStyle="bold" android:textColor="@color/text_secondary"/>
+                            <TextView android:id="@+id/tvCvssPreview"
+                                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="0.0" android:textSize="32sp" android:textStyle="bold"
+                                android:textColor="@color/text_primary" android:layout_marginEnd="8dp"/>
+                            <TextView android:id="@+id/tvCvssPreviewSeverity"
+                                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="Low" android:textSize="12sp" android:textStyle="bold"/>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <!-- Row 1 metrics -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginEnd="4dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_av" android:textSize="10sp" android:textAllCaps="true"/>
+                            <Spinner android:id="@+id/spinnerAV" android:layout_width="match_parent" android:layout_height="44dp" android:background="@drawable/bg_spinner" android:popupBackground="@drawable/bg_popup" android:overlapAnchor="false" android:dropDownVerticalOffset="4dp" />
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="4dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_ac" android:textSize="10sp" android:textAllCaps="true"/>
+                            <Spinner android:id="@+id/spinnerAC" android:layout_width="match_parent" android:layout_height="44dp" android:background="@drawable/bg_spinner" android:popupBackground="@drawable/bg_popup" android:overlapAnchor="false" android:dropDownVerticalOffset="4dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Row 2 metrics -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginEnd="4dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_pr" android:textSize="10sp" android:textAllCaps="true"/>
+                            <Spinner android:id="@+id/spinnerPR" android:layout_width="match_parent" android:layout_height="44dp" android:background="@drawable/bg_spinner" android:popupBackground="@drawable/bg_popup" android:overlapAnchor="false" android:dropDownVerticalOffset="4dp" />
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="4dp">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_ui" android:textSize="10sp" android:textAllCaps="true"/>
+                            <Spinner android:id="@+id/spinnerUI" android:layout_width="match_parent" android:layout_height="44dp" android:background="@drawable/bg_spinner" android:popupBackground="@drawable/bg_popup" android:overlapAnchor="false" android:dropDownVerticalOffset="4dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Row 3 metrics (Impact) -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="16dp">
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_vc" android:textSize="10sp" android:textAllCaps="true"/>
+                            <Spinner android:id="@+id/spinnerVC" android:layout_width="match_parent" android:layout_height="44dp" android:background="@drawable/bg_spinner" android:popupBackground="@drawable/bg_popup" android:overlapAnchor="false" android:dropDownVerticalOffset="4dp" />
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_vi" android:textSize="10sp" android:textAllCaps="true"/>
+                            <Spinner android:id="@+id/spinnerVI" android:layout_width="match_parent" android:layout_height="44dp" android:background="@drawable/bg_spinner" android:popupBackground="@drawable/bg_popup" android:overlapAnchor="false" android:dropDownVerticalOffset="4dp" />
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/label_va" android:textSize="10sp" android:textAllCaps="true"/>
+                            <Spinner android:id="@+id/spinnerVA" android:layout_width="match_parent" android:layout_height="44dp" android:background="@drawable/bg_spinner" android:popupBackground="@drawable/bg_popup" android:overlapAnchor="false" android:dropDownVerticalOffset="4dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnAddVuln"
+                        android:layout_width="match_parent" android:layout_height="56dp"
+                        android:text="@string/btn_add_vuln"
+                        app:cornerRadius="12dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/vuln_list_title" android:textSize="18sp" android:textStyle="bold"
+                android:textColor="@color/text_primary" android:layout_marginBottom="12dp"/>
+
+            <TextView android:id="@+id/tvVulnEmpty"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/vuln_list_empty"
+                android:textSize="14sp" android:textColor="@color/text_secondary"
+                android:gravity="center" android:padding="32dp"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvVulnerabilities"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

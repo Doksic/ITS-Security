@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Theme: White & Emerald Green -->
+    <color name="primary">#059669</color> <!-- Emerald Green -->
+    <color name="primary_variant">#047857</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="secondary">#10B981</color>
+    <color name="secondary_variant">#059669</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#F0FDF4</color> <!-- Very Light Green Tint -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="on_background">#064E3B</color>
+    <color name="on_surface">#065F46</color>
+
+    <color name="divider">#D1FAE5</color>
+    <color name="outline">#A7F3D0</color>
+
+    <color name="text_primary">#064E3B</color>
+    <color name="text_secondary">#065F46</color>
+
+    <!-- Severity Colors (Light) -->
+    <color name="severity_critical">#DC2626</color>
+    <color name="severity_critical_bg">#FEE2E2</color>
+    <color name="severity_high">#EA580C</color>
+    <color name="severity_high_bg">#FFEDD5</color>
+    <color name="severity_medium">#D97706</color>
+    <color name="severity_medium_bg">#FEF3C7</color>
+    <color name="severity_low">#059669</color>
+    <color name="severity_low_bg">#D1FAE5</color>
+</resources>

@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/cia_title"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="4dp"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/cia_subtitle"
+            android:textSize="13sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Result card -->
+        <com.google.android.material.card.MaterialCardView android:id="@+id/layoutCiaResult"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:visibility="gone"
+            app:cardCornerRadius="16dp" app:cardElevation="4dp"
+            app:cardBackgroundColor="@color/primary"
+            android:layout_marginBottom="24dp"
+            app:strokeWidth="0dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+                <TextView android:id="@+id/tvCiaTotalScore"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0%" android:textSize="44sp" android:textStyle="bold"
+                    android:textColor="#FFFFFF" android:layout_gravity="center_horizontal"/>
+                <TextView android:id="@+id/tvCiaLevel"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/label_level" android:textSize="14sp" android:textColor="#E0E7FF"
+                    android:layout_gravity="center_horizontal" android:layout_marginBottom="16dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="C" android:textColor="#E0E7FF" android:textStyle="bold"/>
+                        <TextView android:id="@+id/tvCScore" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="—" android:textColor="#FFFFFF" android:textStyle="bold"/>
+                        <ProgressBar android:id="@+id/progressC" style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="match_parent" android:layout_height="4dp" android:max="100"
+                            android:progressTint="#FFFFFF" android:progressBackgroundTint="#30FFFFFF"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:layout_marginHorizontal="8dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="I" android:textColor="#E0E7FF" android:textStyle="bold"/>
+                        <TextView android:id="@+id/tvIScore" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="—" android:textColor="#FFFFFF" android:textStyle="bold"/>
+                        <ProgressBar android:id="@+id/progressI" style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="match_parent" android:layout_height="4dp" android:max="100"
+                            android:progressTint="#FFFFFF" android:progressBackgroundTint="#30FFFFFF"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="A" android:textColor="#E0E7FF" android:textStyle="bold"/>
+                        <TextView android:id="@+id/tvAScore" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:text="—" android:textColor="#FFFFFF" android:textStyle="bold"/>
+                        <ProgressBar android:id="@+id/progressA" style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="match_parent" android:layout_height="4dp" android:max="100"
+                            android:progressTint="#FFFFFF" android:progressBackgroundTint="#30FFFFFF"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Section 0: Data Context -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/data_context" android:textSize="14sp" android:textStyle="bold" android:textAllCaps="true"
+            android:textColor="@color/primary" android:layout_marginBottom="8dp"/>
+
+        <Spinner android:id="@+id/spinnerDataType"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:background="@drawable/bg_spinner"
+            android:paddingHorizontal="12dp"
+            android:layout_marginBottom="20dp"
+            android:popupBackground="@drawable/bg_popup"
+            android:overlapAnchor="false"
+            android:dropDownVerticalOffset="4dp"/>
+
+        <!-- Section 1: Confidentiality -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/confidentiality" android:textSize="16sp" android:textStyle="bold"
+            android:textColor="@color/text_primary" android:layout_marginBottom="8dp"/>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="20dp"
+            app:cardCornerRadius="16dp" app:cardElevation="2dp" app:strokeWidth="0dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/access_control" android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                    <SeekBar android:id="@+id/seekAccessControl" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="4" android:progress="2"/>
+                    <TextView android:id="@+id/tvAccessControlVal" android:layout_width="24dp" android:layout_height="wrap_content" android:text="3" android:textStyle="bold" android:textColor="@color/primary" android:gravity="center"/>
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider" android:layout_marginVertical="12dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/encryption" android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                    <SeekBar android:id="@+id/seekEncryption" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="4" android:progress="2"/>
+                    <TextView android:id="@+id/tvEncryptionVal" android:layout_width="24dp" android:layout_height="wrap_content" android:text="3" android:textStyle="bold" android:textColor="@color/primary" android:gravity="center"/>
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider" android:layout_marginVertical="12dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/audit_logging" android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                    <SeekBar android:id="@+id/seekAudit" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="4" android:progress="2"/>
+                    <TextView android:id="@+id/tvAuditVal" android:layout_width="24dp" android:layout_height="wrap_content" android:text="3" android:textStyle="bold" android:textColor="@color/primary" android:gravity="center"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Section 2: Integrity -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/integrity" android:textSize="16sp" android:textStyle="bold"
+            android:textColor="@color/text_primary" android:layout_marginBottom="8dp"/>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="20dp"
+            app:cardCornerRadius="16dp" app:cardElevation="2dp" app:strokeWidth="0dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/integrity_control" android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                    <SeekBar android:id="@+id/seekIntegrityControl" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="4" android:progress="2"/>
+                    <TextView android:id="@+id/tvIntegrityControlVal" android:layout_width="24dp" android:layout_height="wrap_content" android:text="3" android:textStyle="bold" android:textColor="@color/secondary" android:gravity="center"/>
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider" android:layout_marginVertical="10dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/mod_protection" android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                    <SeekBar android:id="@+id/seekModProtection" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="4" android:progress="2"/>
+                    <TextView android:id="@+id/tvModProtectionVal" android:layout_width="24dp" android:layout_height="wrap_content" android:text="3" android:textStyle="bold" android:textColor="@color/secondary" android:gravity="center"/>
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider" android:layout_marginVertical="10dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/backup" android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                    <SeekBar android:id="@+id/seekBackup" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="4" android:progress="1"/>
+                    <TextView android:id="@+id/tvBackupVal" android:layout_width="24dp" android:layout_height="wrap_content" android:text="2" android:textStyle="bold" android:textColor="@color/secondary" android:gravity="center"/>
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider" android:layout_marginVertical="10dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/digital_sign" android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                    <SeekBar android:id="@+id/seekDigitalSign" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="4" android:progress="1"/>
+                    <TextView android:id="@+id/tvDigitalSignVal" android:layout_width="24dp" android:layout_height="wrap_content" android:text="2" android:textStyle="bold" android:textColor="@color/secondary" android:gravity="center"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Section 3: Availability -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/availability" android:textSize="16sp" android:textStyle="bold"
+            android:textColor="@color/text_primary" android:layout_marginBottom="8dp"/>
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="24dp"
+            app:cardCornerRadius="16dp" app:cardElevation="2dp" app:strokeWidth="0dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/sla_uptime" android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                    <SeekBar android:id="@+id/seekSla" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="4" android:progress="2"/>
+                    <TextView android:id="@+id/tvSlaVal" android:layout_width="24dp" android:layout_height="wrap_content" android:text="3" android:textStyle="bold" android:textColor="@color/severity_high" android:gravity="center"/>
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider" android:layout_marginVertical="10dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/fault_tolerance" android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                    <SeekBar android:id="@+id/seekFaultTolerance" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="4" android:progress="2"/>
+                    <TextView android:id="@+id/tvFaultToleranceVal" android:layout_width="24dp" android:layout_height="wrap_content" android:text="3" android:textStyle="bold" android:textColor="@color/severity_high" android:gravity="center"/>
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider" android:layout_marginVertical="10dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/ddos_protection" android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                    <SeekBar android:id="@+id/seekDdos" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="4" android:progress="1"/>
+                    <TextView android:id="@+id/tvDdosVal" android:layout_width="24dp" android:layout_height="wrap_content" android:text="2" android:textStyle="bold" android:textColor="@color/severity_high" android:gravity="center"/>
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider" android:layout_marginVertical="10dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/monitoring" android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+                    <SeekBar android:id="@+id/seekMonitoring" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:max="4" android:progress="2"/>
+                    <TextView android:id="@+id/tvMonitoringVal" android:layout_width="24dp" android:layout_height="wrap_content" android:text="3" android:textStyle="bold" android:textColor="@color/severity_high" android:gravity="center"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCalcCia"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/btn_calc_cia"
+            app:cornerRadius="12dp"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

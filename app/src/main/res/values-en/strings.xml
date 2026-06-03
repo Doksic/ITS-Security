@@ -1,0 +1,183 @@
+<resources>
+    <string name="app_name">ITS Security</string>
+    <string name="login_title">System Authorization</string>
+    <string name="login_label">Login</string>
+    <string name="password_label">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register</string>
+    <string name="btn_saved_accounts">Choose from Saved</string>
+    <string name="register_title">New User Registration</string>
+    <string name="back_to_login">Login</string>
+
+    <string name="nav_overview">Overview</string>
+    <string name="nav_cia">CIA</string>
+    <string name="nav_cvss">CVSS</string>
+    <string name="nav_index">Index</string>
+    <string name="nav_report">Report</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="overview_title">ITS Security Overview</string>
+    <string name="label_iiz">IIZ INDEX</string>
+    <string name="label_cia">CIA SCORE</string>
+    <string name="label_vulns">VULNERABILITIES</string>
+    <string name="label_avg_cvss">AVG. CVSS</string>
+    <string name="label_crit_threats">Critical Threats 🔥</string>
+    <string name="label_profile">Security Profile</string>
+    <string name="label_recommendations">Key Recommendations</string>
+    <string name="status_not_calculated">Not calculated</string>
+    <string name="status_evaluate_cia">Evaluate triad</string>
+    <string name="default_alerts">Complete the assessment to receive recommendations.</string>
+
+    <string name="settings_theme">UI THEME</string>
+    <string name="settings_language">LANGUAGE</string>
+    <string name="settings_path">REPORT SAVE PATH</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="btn_change_path">Change Folder</string>
+    <string name="import_txt">Import .txt</string>
+    <string name="empty_saved">No saved reports yet</string>
+
+    <string name="cia_title">CIA Triad Assessment</string>
+    <string name="cia_subtitle">Confidentiality · Integrity · Availability</string>
+    <string name="label_level">Level</string>
+    <string name="data_context">Data Context</string>
+    <string name="confidentiality">🔒 Confidentiality</string>
+    <string name="integrity">🛡️ Integrity</string>
+    <string name="availability">📡 Availability</string>
+    <string name="access_control">Access Control</string>
+    <string name="encryption">Encryption</string>
+    <string name="audit_logging">Audit and Logging</string>
+    <string name="integrity_control">Integrity Control</string>
+    <string name="mod_protection">Protection from changes</string>
+    <string name="backup">Backup</string>
+    <string name="digital_sign">Digital Signature</string>
+    <string name="sla_uptime">SLA and Uptime</string>
+    <string name="fault_tolerance">Fault Tolerance</string>
+    <string name="ddos_protection">DDoS Protection</string>
+    <string name="monitoring">Monitoring</string>
+    <string name="btn_calc_cia">Calculate Metrics</string>
+
+    <string name="cvss_title">Vulnerability Analysis</string>
+    <string name="cvss_subtitle">CVSS v3.1 Methodology</string>
+    <string name="hint_vuln_name">CVE / Vulnerability Name</string>
+    <string name="hint_component">Vulnerable Component</string>
+    <string name="label_current_score">Current Score:</string>
+    <string name="btn_add_vuln">Add to List</string>
+    <string name="vuln_list_title">Vulnerability List</string>
+    <string name="vuln_list_empty">List is empty</string>
+
+    <string name="index_title">ITS Security Index</string>
+    <string name="level_protection">Protection Level</string>
+    <string name="org_short">Org.</string>
+    <string name="tech_short">Tech.</string>
+    <string name="phys_short">Phys.</string>
+    <string name="org_measures">📋 Organizational Measures</string>
+    <string name="security_policy">Security Policy</string>
+    <string name="staff_training">Staff Training</string>
+    <string name="incidents">Incidents</string>
+    <string name="audit">Audit</string>
+    <string name="tech_measures">🛡️ Technical Measures</string>
+    <string name="firewall">Firewall</string>
+    <string name="siem_ids">SIEM / IDS</string>
+    <string name="vpn_tls">VPN / TLS</string>
+    <string name="antivirus">Antivirus</string>
+    <string name="vuln_scan">Vulnerability Scan</string>
+    <string name="phys_protection">🏢 Physical Protection</string>
+    <string name="skud">ACS</string>
+    <string name="cctv">CCTV</string>
+    <string name="btn_calc_index">Calculate IIZ</string>
+
+    <string name="report_gen_title">Report Generation</string>
+    <string name="hint_system_name">System Name</string>
+    <string name="hint_author">Author / Auditor</string>
+    <string name="hint_date">Date</string>
+    <string name="label_security_class">Security Class</string>
+    <string name="btn_generate_report_page">Generate Report</string>
+    <string name="btn_save_to_file">Save to File</string>
+    <string name="label_assessment_result">Assessment Result:</string>
+
+    <string name="datatype_state_secret">State Secret / Classified</string>
+    <string name="datatype_personal_data">Personal Data (PII)</string>
+    <string name="datatype_confidential">Confidential Service Info</string>
+    <string name="datatype_corporate">Internal Corporate Data</string>
+    <string name="datatype_public">Public Information</string>
+
+    <string name="severity_critical">Critical</string>
+    <string name="severity_high">High</string>
+    <string name="severity_medium">Medium</string>
+    <string name="severity_low">Low</string>
+    <string name="severity_none">None</string>
+
+    <string name="level_high">High Protection Level</string>
+    <string name="level_sufficient">Sufficient Protection Level</string>
+    <string name="level_basic">Basic Protection Level</string>
+    <string name="level_critical_low">Critically Low Level</string>
+
+    <string name="class_3">Class 3 (Public Network)</string>
+    <string name="class_2">Class 2 (Corporate Network)</string>
+    <string name="class_1">Class 1 (Closed Network)</string>
+
+    <string name="rec_critical">⛔ Immediately address %1$d critical vulnerabilities</string>
+    <string name="rec_conf">🔒 Strengthen access control and data encryption</string>
+    <string name="rec_integ">💾 Implement integrity controls and backups</string>
+    <string name="rec_avail">🖥 Increase fault tolerance and DDoS protection</string>
+    <string name="rec_org">📋 Update security policy and conduct staff training</string>
+    <string name="rec_tech">🛡 Improve technical protection (SIEM, IDS/IPS)</string>
+    <string name="rec_phys">🏢 Strengthen physical protection of ITS objects</string>
+    <string name="rec_ok">✅ System meets basic requirements. Regular audit recommended.</string>
+
+    <string name="report_header">ITS SECURITY ASSESSMENT REPORT</string>
+    <string name="report_system">System</string>
+    <string name="report_class">Security Class</string>
+    <string name="report_author">Auditor</string>
+    <string name="report_date">Date</string>
+    <string name="report_sec_1">1. GENERAL METRICS</string>
+    <string name="report_sec_2">2. CIA TRIAD ASSESSMENT</string>
+    <string name="report_sec_3">3. SECURITY INDEX (IIZ)</string>
+    <string name="report_sec_4">4. VULNERABILITY LIST (CVSS v3.1)</string>
+    <string name="report_sec_5">5. RECOMMENDATIONS</string>
+    <string name="report_footer">Regulatory basis: ND TZI 2.5-004-99,\nCVSS v3.1 (FIRST.org)\nGenerated</string>
+
+    <string name="msg_wrong_auth">Invalid login or password</string>
+
+    <string name="label_av">VECTOR (AV)</string>
+    <string name="label_ac">COMPLEXITY (AC)</string>
+    <string name="label_pr">PRIVILEGES (PR)</string>
+    <string name="label_ui">INTERACTION (UI)</string>
+    <string name="label_vc">CONF. (VC)</string>
+    <string name="label_vi">INTEG. (VI)</string>
+    <string name="label_va">AVAIL. (VA)</string>
+    <string name="msg_reg_success">Registration successful!</string>
+    <string name="msg_user_exists">User already exists</string>
+    <string name="msg_short_data">Login (min 3) and password (min 4) are too short</string>
+    <string name="msg_saved_to">Saved to: %1$s</string>
+    <string name="msg_import_success">Report imported successfully</string>
+    <string name="msg_gen_first">Generate report first</string>
+    <string name="dialog_choose_acc">Choose Account</string>
+    <string name="dialog_delete_title">Delete Report?</string>
+    <string name="dialog_delete_msg">Are you sure you want to delete this report from the database?</string>
+    <string name="btn_close">Close</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- CVSS Metric Values -->
+    <string name="av_network">Network (N)</string>
+    <string name="av_adjacent">Adjacent (A)</string>
+    <string name="av_local">Local (L)</string>
+    <string name="av_physical">Physical (P)</string>
+
+    <string name="ac_low">Low (L)</string>
+    <string name="ac_high">High (H)</string>
+
+    <string name="pr_none">None (N)</string>
+    <string name="pr_low">Low (L)</string>
+    <string name="pr_high">High (H)</string>
+
+    <string name="ui_none">None (N)</string>
+    <string name="ui_required">Required (R)</string>
+
+    <string name="impact_high">High (H)</string>
+    <string name="impact_low">Low (L)</string>
+    <string name="impact_none">None (N)</string>
+</resources>

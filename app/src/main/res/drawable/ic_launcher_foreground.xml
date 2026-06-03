@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Shield centered perfectly -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M54,22 L28,32 V55 C28,75 54,86 54,86 C54,86 80,75 80,55 V32 L54,22 Z" />
+
+    <!-- Lock Shackle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,40 c-4.42,0 -8,3.58 -8,8 v4 h16 v-4 c0,-4.42 -3.58,-8 -8,-8 z M54,44 c2.21,0 4,1.79 4,4 v4 h-8 v-4 c0,-2.21 1.79,-4 4,-4 z" />
+    <!-- Lock Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,52 h24 v18 h-24 z" />
+</vector>

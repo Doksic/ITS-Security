@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/dashboardFragment"
+        android:title="@string/nav_overview"
+        android:icon="@android:drawable/ic_menu_compass"/>
+    <item android:id="@+id/ciaFragment"
+        android:title="@string/nav_cia"
+        android:icon="@android:drawable/ic_menu_manage"/>
+    <item android:id="@+id/cvssFragment"
+        android:title="@string/nav_cvss"
+        android:icon="@android:drawable/ic_menu_search"/>
+    <item android:id="@+id/securityIndexFragment"
+        android:title="@string/nav_index"
+        android:icon="@android:drawable/ic_menu_info_details"/>
+    <item android:id="@+id/reportFragment"
+        android:title="@string/nav_report"
+        android:icon="@android:drawable/ic_menu_agenda"/>
+</menu>

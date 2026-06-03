@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment android:id="@+id/loginFragment"
+        android:name="ua.edu.its.security.ui.LoginFragment"
+        android:label="Вхід">
+        <action
+            android:id="@+id/action_loginFragment_to_dashboardFragment"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/registerFragment"
+        android:name="ua.edu.its.security.ui.RegisterFragment"
+        android:label="Реєстрація" />
+
+    <fragment android:id="@+id/dashboardFragment"
+        android:name="ua.edu.its.security.ui.DashboardFragment"
+        android:label="@string/nav_overview"/>
+    <fragment android:id="@+id/ciaFragment"
+        android:name="ua.edu.its.security.ui.CIAFragment"
+        android:label="@string/nav_cia"/>
+    <fragment android:id="@+id/cvssFragment"
+        android:name="ua.edu.its.security.ui.CVSSFragment"
+        android:label="@string/nav_cvss"/>
+    <fragment android:id="@+id/securityIndexFragment"
+        android:name="ua.edu.its.security.ui.SecurityIndexFragment"
+        android:label="@string/nav_index"/>
+    <fragment android:id="@+id/reportFragment"
+        android:name="ua.edu.its.security.ui.ReportFragment"
+        android:label="@string/nav_report"/>
+
+    <fragment android:id="@+id/settingsFragment"
+        android:name="ua.edu.its.security.ui.SettingsFragment"
+        android:label="@string/nav_settings"/>
+
+    <fragment android:id="@+id/savedReportsFragment"
+        android:name="ua.edu.its.security.ui.SavedReportsFragment"
+        android:label="@string/nav_saved"/>
+</navigation>

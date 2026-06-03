@@ -1,0 +1,183 @@
+<resources>
+    <string name="app_name">ITS Security</string>
+    <string name="login_title">Авторизація в системі</string>
+    <string name="login_label">Логін</string>
+    <string name="password_label">Пароль</string>
+    <string name="btn_login">Увійти</string>
+    <string name="btn_register">Зареєструватися</string>
+    <string name="btn_saved_accounts">Вибрати зі збережених</string>
+    <string name="register_title">Реєстрація нового користувача</string>
+    <string name="back_to_login">Увійти</string>
+
+    <string name="nav_overview">Огляд</string>
+    <string name="nav_cia">CIA</string>
+    <string name="nav_cvss">CVSS</string>
+    <string name="nav_index">Індекс</string>
+    <string name="nav_report">Звіт</string>
+    <string name="nav_saved">Збережене</string>
+    <string name="nav_settings">Налаштування</string>
+
+    <string name="overview_title">Огляд безпеки ІТС</string>
+    <string name="label_iiz">ІНДЕКС ІІЗ</string>
+    <string name="label_cia">ОЦІНКА CIA</string>
+    <string name="label_vulns">ВРАЗЛИВОСТІ</string>
+    <string name="label_avg_cvss">СЕР. CVSS</string>
+    <string name="label_crit_threats">Критичні загрози 🔥</string>
+    <string name="label_profile">Профіль захищеності</string>
+    <string name="label_recommendations">Ключові рекомендації</string>
+    <string name="status_not_calculated">Не розраховано</string>
+    <string name="status_evaluate_cia">Оцініть тріаду</string>
+    <string name="default_alerts">Завершіть оцінювання для отримання рекомендацій.</string>
+
+    <string name="settings_theme">ТЕМА ОФОРМЛЕННЯ</string>
+    <string name="settings_language">МОВА</string>
+    <string name="settings_path">ШЛЯХ ЗБЕРЕЖЕННЯ ЗВІТІВ</string>
+    <string name="theme_light">Світла</string>
+    <string name="theme_dark">Темна</string>
+    <string name="btn_change_path">Змінити папку</string>
+    <string name="import_txt">Імпортувати .txt</string>
+    <string name="empty_saved">Збережених звітів поки немає</string>
+
+    <string name="cia_title">Оцінка за CIA-тріадою</string>
+    <string name="cia_subtitle">Конфіденційність · Цілісність · Доступність</string>
+    <string name="label_level">Рівень</string>
+    <string name="data_context">Контекст даних</string>
+    <string name="confidentiality">🔒 Конфіденційність</string>
+    <string name="integrity">🛡️ Цілісність</string>
+    <string name="availability">📡 Доступність</string>
+    <string name="access_control">Контроль доступу</string>
+    <string name="encryption">Шифрування</string>
+    <string name="audit_logging">Аудит та логування</string>
+    <string name="integrity_control">Контроль цілісності</string>
+    <string name="mod_protection">Захист від змін</string>
+    <string name="backup">Резервне копіювання</string>
+    <string name="digital_sign">Цифровий підпис</string>
+    <string name="sla_uptime">SLA та Uptime</string>
+    <string name="fault_tolerance">Відмовостійкість</string>
+    <string name="ddos_protection">Захист від DDoS</string>
+    <string name="monitoring">Моніторинг</string>
+    <string name="btn_calc_cia">Розрахувати показники</string>
+
+    <string name="cvss_title">Аналіз вразливостей</string>
+    <string name="cvss_subtitle">Методологія CVSS v3.1</string>
+    <string name="hint_vuln_name">CVE / Назва вразливості</string>
+    <string name="hint_component">Вразливий компонент</string>
+    <string name="label_current_score">Поточна оцінка:</string>
+    <string name="btn_add_vuln">Додати до списку</string>
+    <string name="vuln_list_title">Список вразливостей</string>
+    <string name="vuln_list_empty">Список порожній</string>
+
+    <string name="index_title">Індекс захищеності ІТС</string>
+    <string name="level_protection">Рівень захисту</string>
+    <string name="org_short">Орг.</string>
+    <string name="tech_short">Тех.</string>
+    <string name="phys_short">Фіз.</string>
+    <string name="org_measures">📋 Організаційні заходи</string>
+    <string name="security_policy">Політика безпеки</string>
+    <string name="staff_training">Навчання персоналу</string>
+    <string name="incidents">Інциденти</string>
+    <string name="audit">Аудит</string>
+    <string name="tech_measures">🛡️ Технічні заходи</string>
+    <string name="firewall">Firewall</string>
+    <string name="siem_ids">SIEM / IDS</string>
+    <string name="vpn_tls">VPN / TLS</string>
+    <string name="antivirus">Антивірус</string>
+    <string name="vuln_scan">Скан вразливостей</string>
+    <string name="phys_protection">🏢 Фізичний захист</string>
+    <string name="skud">СКУД</string>
+    <string name="cctv">CCTV</string>
+    <string name="btn_calc_index">Розрахувати ІІЗ</string>
+
+    <string name="report_gen_title">Генерація звіту</string>
+    <string name="hint_system_name">Назва системи</string>
+    <string name="hint_author">Автор / Аудитор</string>
+    <string name="hint_date">Дата</string>
+    <string name="label_security_class">Клас захищеності</string>
+    <string name="btn_generate_report">Сформувати звіт</string>
+    <string name="btn_generate_report_page">Сформувати звіт</string>
+    <string name="btn_save_to_file">Зберегти у файл</string>
+    <string name="label_assessment_result">Результат оцінювання:</string>
+
+    <string name="label_av">ВЕКТОР (AV)</string>
+    <string name="label_ac">СКЛАДНІСТЬ (AC)</string>
+    <string name="label_pr">ПРИВІЛЕЇ (PR)</string>
+    <string name="label_ui">ВЗАЄМОДІЯ (UI)</string>
+    <string name="label_vc">КОНФ. (VC)</string>
+    <string name="label_vi">ЦІЛІСН. (VI)</string>
+    <string name="label_va">ДОСТУПН. (VA)</string>
+
+    <string name="msg_wrong_auth">Невірний логін або пароль</string>
+    <string name="msg_reg_success">Реєстрація успішна!</string>
+    <string name="msg_user_exists">Користувач вже існує</string>
+    <string name="msg_short_data">Логін (мін. 3) та пароль (мін. 4) занадто короткі</string>
+    <string name="msg_saved_to">Збережено у: %1$s</string>
+    <string name="msg_import_success">Звіт успішно імпортовано</string>
+    <string name="msg_gen_first">Спочатку згенеруйте звіт</string>
+    <string name="dialog_choose_acc">Виберіть акаунт</string>
+    <string name="dialog_delete_title">Видалити звіт?</string>
+    <string name="dialog_delete_msg">Ви впевнені, що хочете видалити цей звіт з бази даних?</string>
+    <string name="btn_close">Закрити</string>
+    <string name="btn_delete">Видалити</string>
+    <string name="btn_cancel">Відміна</string>
+
+    <string name="datatype_state_secret">Державна таємниця / Секретно</string>
+    <string name="datatype_personal_data">Персональні дані (ПДн)</string>
+    <string name="datatype_confidential">Конфіденційна службова інформація</string>
+    <string name="datatype_corporate">Внутрішні корпоративні дані</string>
+    <string name="datatype_public">Публічна інформація</string>
+
+    <string name="severity_critical">Критична</string>
+    <string name="severity_high">Висока</string>
+    <string name="severity_medium">Середня</string>
+    <string name="severity_low">Низька</string>
+    <string name="severity_none">Відсутня</string>
+
+    <string name="level_high">Високий рівень захисту</string>
+    <string name="level_sufficient">Достатній рівень захисту</string>
+    <string name="level_basic">Базовий рівень захисту</string>
+    <string name="level_critical_low">Критично низький рівень</string>
+
+    <string name="class_3">3 клас (публічна мережа)</string>
+    <string name="class_2">2 клас (корпоративна мережа)</string>
+    <string name="class_1">1 клас (закрита мережа)</string>
+
+    <string name="rec_critical">⛔ Негайно усунути %1$d критичних вразливостей</string>
+    <string name="rec_conf">🔒 Посилити контроль доступу та шифрування даних</string>
+    <string name="rec_integ">💾 Впровадити засоби контролю цілісності та резервне копіювання</string>
+    <string name="rec_avail">🖥 Підвищити відмовостійкість та захист від DDoS-атак</string>
+    <string name="rec_org">📋 Оновити політику ІБ та провести навчання персоналу</string>
+    <string name="rec_tech">🛡 Вдосконалити технічні засоби захисту (SIEM, IDS/IPS)</string>
+    <string name="rec_phys">🏢 Посилити фізичний захист об\'єктів ІТС</string>
+    <string name="rec_ok">✅ Система відповідає базовим вимогам. Рекомендовано регулярний аудит.</string>
+    <string name="report_header">АКТ ОЦІНЮВАННЯ ЗАХИЩЕНОСТІ ІТС</string>
+    <string name="report_system">Система</string>
+    <string name="report_class">Клас захищеності</string>
+    <string name="report_author">Виконавець</string>
+    <string name="report_date">Дата</string>
+    <string name="report_sec_1">1. ЗАГАЛЬНІ ПОКАЗНИКИ</string>
+    <string name="report_sec_2">2. ОЦІНКА ЗА CIA-ТРІАДОЮ</string>
+    <string name="report_sec_3">3. ІНДЕКС ЗАХИЩЕНОСТІ (ІІЗ)</string>
+    <string name="report_sec_4">4. ПЕРЕЛІК ВРАЗЛИВОСТЕЙ (CVSS v3.1)</string>
+    <string name="report_sec_5">5. РЕКОМЕНДАЦІЇ</string>
+    <string name="report_footer">Нормативна база: НД ТЗІ 2.5-004-99,\nCVSS v3.1 (FIRST.org)\nСформовано</string>
+
+    <!-- CVSS Metric Values -->
+    <string name="av_network">Мережевий (N)</string>
+    <string name="av_adjacent">Суміжний (A)</string>
+    <string name="av_local">Локальний (L)</string>
+    <string name="av_physical">Фізичний (P)</string>
+
+    <string name="ac_low">Низька (L)</string>
+    <string name="ac_high">Висока (H)</string>
+
+    <string name="pr_none">Відсутні (N)</string>
+    <string name="pr_low">Низькі (L)</string>
+    <string name="pr_high">Високі (H)</string>
+
+    <string name="ui_none">Не потрібна (N)</string>
+    <string name="ui_required">Потрібна (R)</string>
+
+    <string name="impact_high">Високий (H)</string>
+    <string name="impact_low">Низький (L)</string>
+    <string name="impact_none">Відсутній (N)</string>
+</resources>
